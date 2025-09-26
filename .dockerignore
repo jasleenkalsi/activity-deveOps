@@ -1,0 +1,10 @@
+__pyache__/
+*.__pyache__
+*.pyo
+*.pyd
+venv/
+env/
+.venv/
+*.log
+.git
+.gitignore
